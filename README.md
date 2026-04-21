@@ -4,6 +4,7 @@
 
 ## Структура проекта
 
+```
 ml-fastapi-docker/
 │
 ├── train.py              # Обучение модели + MLflow logging + регистрация в Model Registry
@@ -13,6 +14,7 @@ ml-fastapi-docker/
 ├── requirements.txt      # Зависимости Python
 ├── Dockerfile            # Инструкция для сборки Docker-образа
 └── README.md             # Этот файл
+```
 
 ## Запуск (локально)
 
